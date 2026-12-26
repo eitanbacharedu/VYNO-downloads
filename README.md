@@ -6,12 +6,12 @@ VYNO עוזר ללמוד משאלה, מתמונה או ממסמך. אפשר לפ
 
 | פלטפורמה | הורדה | גודל |
 | --- | --- | --- |
-| Windows · מתקין פיתוח ללא חתימה | [VYNO-Setup-0.1.0.exe](https://github.com/eitanbacharedu/VYNO-downloads/releases/download/v0.1.0-dev.2/VYNO-Setup-0.1.0.exe) | 109.6 MB |
-| Android · חבילת פיתוח בחתימת בדיקה | [VYNO-0.1.0-debug.apk](https://github.com/eitanbacharedu/VYNO-downloads/releases/download/v0.1.0-dev.2/VYNO-0.1.0-debug.apk) | 24.9 MB |
-| Chrome ו־Edge · ZIP למפתחים | [chromium-development.zip](https://github.com/eitanbacharedu/VYNO-downloads/releases/download/v0.1.0-dev.2/chromium-development.zip) | 86 KB |
-| Firefox · התקנה זמנית | [firefox-development.zip](https://github.com/eitanbacharedu/VYNO-downloads/releases/download/v0.1.0-dev.2/firefox-development.zip) | 86 KB |
+| Windows · מתקין פיתוח ללא חתימה | [VYNO-Setup-0.1.0.exe](https://github.com/eitanbacharedu/VYNO-downloads/releases/download/v0.1.0-dev.3/VYNO-Setup-0.1.0.exe) | 109.6 MiB |
+| Android · חבילת פיתוח בחתימת בדיקה | [VYNO-0.1.0-debug.apk](https://github.com/eitanbacharedu/VYNO-downloads/releases/download/v0.1.0-dev.3/VYNO-0.1.0-debug.apk) | 24.9 MiB |
+| Chrome ו־Edge · ZIP למפתחים | [chromium-development.zip](https://github.com/eitanbacharedu/VYNO-downloads/releases/download/v0.1.0-dev.3/chromium-development.zip) | 95.9 KiB |
+| Firefox · התקנה זמנית | [firefox-development.zip](https://github.com/eitanbacharedu/VYNO-downloads/releases/download/v0.1.0-dev.3/firefox-development.zip) | 96.0 KiB |
 
-[בדיקת תקינות הקבצים (SHA-256)](https://github.com/eitanbacharedu/VYNO-downloads/releases/download/v0.1.0-dev.2/SHA256SUMS.txt) · [הערות גרסה](../../releases/tag/v0.1.0-dev.2) · [מדריך התקנה](INSTALL.md)
+[בדיקת תקינות הקבצים (SHA-256)](https://github.com/eitanbacharedu/VYNO-downloads/releases/download/v0.1.0-dev.3/SHA256SUMS.txt) · [הערות גרסה](../../releases/tag/v0.1.0-dev.3) · [מדריך התקנה](INSTALL.md)
 
 גרסת Android נבדקה באמולטור. מתקין Windows ללא חתימה. התוספים מיועדים להתקנה ידנית. הגרסה כוללת בדיקת עדכונים והפעלה קבועה באתרים שתבחרו.
 
