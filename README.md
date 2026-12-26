@@ -2,6 +2,19 @@
 
 VYNO עוזר ללמוד משאלה, מתמונה או ממסמך. אפשר לפתור תרגיל, ללמוד את דרך הפתרון, לבדוק תשובה או לסרוק שאלות. הממשק תומך בעברית ובאנגלית.
 
+## הורדה ישירה · 0.1.0 לפיתוח
+
+| פלטפורמה | הורדה | גודל |
+| --- | --- | --- |
+| Windows · מתקין פיתוח ללא חתימה | [VYNO-Setup-0.1.0.exe](https://github.com/eitanbacharedu/VYNO-downloads/releases/download/v0.1.0-dev.1/VYNO-Setup-0.1.0.exe) | 109.6 MB |
+| Android · חבילת פיתוח בחתימת בדיקה | [VYNO-0.1.0-debug.apk](https://github.com/eitanbacharedu/VYNO-downloads/releases/download/v0.1.0-dev.1/VYNO-0.1.0-debug.apk) | 24.8 MB |
+| Chrome ו־Edge · ZIP למפתחים | [chromium-development.zip](https://github.com/eitanbacharedu/VYNO-downloads/releases/download/v0.1.0-dev.1/chromium-development.zip) | 79 KB |
+| Firefox · התקנה זמנית | [firefox-development.zip](https://github.com/eitanbacharedu/VYNO-downloads/releases/download/v0.1.0-dev.1/firefox-development.zip) | 79 KB |
+
+[בדיקת תקינות הקבצים (SHA-256)](https://github.com/eitanbacharedu/VYNO-downloads/releases/download/v0.1.0-dev.1/SHA256SUMS.txt) · [הערות גרסה](../../releases/tag/v0.1.0-dev.1) · [מדריך התקנה](INSTALL.md)
+
+גרסת Android נבדקה באמולטור. חבילות התוסף מיועדות להתקנה ידנית. גרסאות Windows ו־Android נבנו לפני השינוי לעברית כברירת מחדל.
+
 ## איפה מתחילים?
 
 | מטרה | מה לפתוח |
@@ -13,7 +26,7 @@ VYNO עוזר ללמוד משאלה, מתמונה או ממסמך. אפשר לפ
 
 ## הורדות
 
-כל גרסה זמינה מופיעה תחת [Releases](../../releases) עם קובצי ההתקנה, הוראות, שינויים וסכומי בדיקה. אם הרשימה ריקה, אין עדיין גרסה ציבורית זמינה. חבילות פיתוח עשויות להיות חסרות חתימה או אישור חנות.
+כל גרסה זמינה מופיעה תחת [Releases](../../releases) עם קובצי ההתקנה, הוראות, שינויים וסכומי בדיקה. חבילות פיתוח עשויות להיות חסרות חתימה או אישור חנות.
 
 [מדריך התקנה והסרה](INSTALL.md) · [פרטיות ושימוש בנתונים](PRIVACY.md) · [דיווח על תקלה](../../issues/new)
 
