@@ -6,12 +6,14 @@ VYNO עוזר ללמוד משאלה, מתמונה או ממסמך. אפשר לפ
 
 | פלטפורמה | הורדה | גודל |
 | --- | --- | --- |
-| Windows · מתקין פיתוח ללא חתימה | [VYNO-Setup-0.1.0.exe](https://github.com/eitanbacharedu/VYNO-downloads/releases/download/v0.1.0-dev.5/VYNO-Setup-0.1.0.exe) | 109.5 MiB |
-| Android · חבילת פיתוח בחתימת בדיקה | [VYNO-0.1.0-debug.apk](https://github.com/eitanbacharedu/VYNO-downloads/releases/download/v0.1.0-dev.5/VYNO-0.1.0-debug.apk) | 24.7 MiB |
-| Chrome ו־Edge · ZIP למפתחים | [chromium-development.zip](https://github.com/eitanbacharedu/VYNO-downloads/releases/download/v0.1.0-dev.5/chromium-development.zip) | 56.3 KiB |
-| Firefox · התקנה זמנית | [firefox-development.zip](https://github.com/eitanbacharedu/VYNO-downloads/releases/download/v0.1.0-dev.5/firefox-development.zip) | 56.3 KiB |
+| Windows · מתקין פיתוח ללא חתימה | [VYNO-Setup-0.1.0.exe](https://github.com/eitanbacharedu/VYNO-downloads/releases/download/v0.1.0-dev.6/VYNO-Setup-0.1.0.exe) | 109.5 MiB |
+| Android · חבילת פיתוח בחתימת בדיקה | [VYNO-0.1.0-debug.apk](https://github.com/eitanbacharedu/VYNO-downloads/releases/download/v0.1.0-dev.6/VYNO-0.1.0-debug.apk) | 24.7 MiB |
+| Chrome ו־Edge · ZIP למפתחים | [chromium-development.zip](https://github.com/eitanbacharedu/VYNO-downloads/releases/download/v0.1.0-dev.6/chromium-development.zip) | 56.6 KiB |
+| Firefox · התקנה זמנית | [firefox-development.zip](https://github.com/eitanbacharedu/VYNO-downloads/releases/download/v0.1.0-dev.6/firefox-development.zip) | 56.6 KiB |
 
-[בדיקת תקינות הקבצים (SHA-256)](https://github.com/eitanbacharedu/VYNO-downloads/releases/download/v0.1.0-dev.5/SHA256SUMS.txt) · [הערות גרסה](../../releases/tag/v0.1.0-dev.5) · [מדריך התקנה](INSTALL.md)
+[בדיקת תקינות הקבצים (SHA-256)](https://github.com/eitanbacharedu/VYNO-downloads/releases/download/v0.1.0-dev.6/SHA256SUMS.txt) · [הערות גרסה](../../releases/tag/v0.1.0-dev.6) · [מדריך התקנה](INSTALL.md)
+
+**מעבר לגרסת הפיתוח החדשה** ההורדה מגרסה קודמת מתבצעת ידנית. ב־Android גבו את ההיסטוריה ושמרו טיוטות בנפרד לפני הסרה. אם מפתח החתימה השתנה, המכשיר עשוי לסרב להתקנה מעל הגרסה הקודמת.
 
 גרסת Android נבדקה באמולטור. מתקין Windows ללא חתימה. התוספים מיועדים להתקנה ידנית. הגרסה כוללת בדיקת עדכונים והפעלה קבועה באתרים שתבחרו.
 
