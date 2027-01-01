@@ -6,18 +6,18 @@ VYNO עוזר ללמוד משאלה, מתמונה או ממסמך. אפשר לפ
 
 [פתיחה ישירה של סביבת העבודה](https://vyno-lab.pages.dev/app/) · [מה התחדש באתר](https://vyno-lab.pages.dev/changelog/) · [הורדות לפי מכשיר](https://vyno-lab.pages.dev/Download/)
 
-באתר אפשר לשייך תמונות לשאלות, לבדוק את השיוך לפני השליחה ולהסיר תמונה בודדת. חבילות ההתקנה והתוספים למטה שייכים לגרסת הפיתוח 0.1.0-dev.12. עדכונים באתר אינם משנים עותק שכבר מותקן במכשיר.
+באתר אפשר לשייך תמונות לשאלות, לבדוק את השיוך לפני השליחה ולהסיר תמונה בודדת. חבילות ההתקנה והתוספים למטה שייכים לגרסת הפיתוח 0.1.0-dev.13. עדכונים באתר אינם משנים עותק שכבר מותקן במכשיר.
 
-## הורדה ישירה · 0.1.0-dev.12
+## הורדה ישירה · 0.1.0-dev.13
 
 | פלטפורמה | הורדה | גודל |
 | --- | --- | --- |
-| Windows · מתקין פיתוח ללא חתימה | [VYNO-Setup-0.1.0.exe](https://github.com/eitanbacharedu/VYNO-downloads/releases/download/v0.1.0-dev.12/VYNO-Setup-0.1.0.exe) | 109.6 MiB |
-| Android · חבילת פיתוח בחתימת בדיקה | [VYNO-0.1.0-debug.apk](https://github.com/eitanbacharedu/VYNO-downloads/releases/download/v0.1.0-dev.12/VYNO-0.1.0-debug.apk) | 24.8 MiB |
-| Chrome ו־Edge · ZIP למפתחים | [chromium-development.zip](https://github.com/eitanbacharedu/VYNO-downloads/releases/download/v0.1.0-dev.12/chromium-development.zip) | 104.5 KiB |
-| Firefox · התקנה זמנית | [firefox-development.zip](https://github.com/eitanbacharedu/VYNO-downloads/releases/download/v0.1.0-dev.12/firefox-development.zip) | 104.1 KiB |
+| Windows · מתקין פיתוח ללא חתימה | [VYNO-Setup-0.1.0.exe](https://github.com/eitanbacharedu/VYNO-downloads/releases/download/v0.1.0-dev.13/VYNO-Setup-0.1.0.exe) | 109.6 MiB |
+| Android · חבילת פיתוח בחתימת בדיקה | [VYNO-0.1.0-debug.apk](https://github.com/eitanbacharedu/VYNO-downloads/releases/download/v0.1.0-dev.13/VYNO-0.1.0-debug.apk) | 24.8 MiB |
+| Chrome ו־Edge · ZIP למפתחים | [chromium-development.zip](https://github.com/eitanbacharedu/VYNO-downloads/releases/download/v0.1.0-dev.13/chromium-development.zip) | 104.5 KiB |
+| Firefox · התקנה זמנית | [firefox-development.zip](https://github.com/eitanbacharedu/VYNO-downloads/releases/download/v0.1.0-dev.13/firefox-development.zip) | 104.1 KiB |
 
-[בדיקת תקינות הקבצים (SHA-256)](https://github.com/eitanbacharedu/VYNO-downloads/releases/download/v0.1.0-dev.12/SHA256SUMS.txt) · [הערות גרסה](../../releases/tag/v0.1.0-dev.12) · [מדריך התקנה](INSTALL.md)
+[בדיקת תקינות הקבצים (SHA-256)](https://github.com/eitanbacharedu/VYNO-downloads/releases/download/v0.1.0-dev.13/SHA256SUMS.txt) · [הערות גרסה](../../releases/tag/v0.1.0-dev.13) · [מדריך התקנה](INSTALL.md)
 
 **מעבר לגרסת הפיתוח החדשה** ההורדה מגרסה קודמת מתבצעת ידנית. ב־Android גבו את ההיסטוריה ושמרו טיוטות בנפרד לפני הסרה. אם מפתח החתימה השתנה, המכשיר עשוי לסרב להתקנה מעל הגרסה הקודמת.
 
